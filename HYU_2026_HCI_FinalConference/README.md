@@ -4,6 +4,7 @@
 
 네이버 AI 브리핑에 인용되는 블로그 크리에이터(네이버 메이트)에게, **돈 대신 "보이는 기여"와 "인정"으로 보상하는 대시보드**를 설계하고 실제 메이트와 함께 평가한 프로젝트입니다.
 
+- 📄 **Poster:** [MateLens 최종 발표 포스터 (PDF)](./MateLens.pdf)
 - 🛠 Stack: React · FastAPI · PostgreSQL (pgvector) · PyTorch · LangGraph · VibeHub 
 ---
 
